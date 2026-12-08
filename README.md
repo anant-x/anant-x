@@ -22,6 +22,10 @@ A prototype that turns a product URL into a vertical promo video. The generation
 ### [VaultView](https://github.com/anant-x/vaultview)
 A read-only Chrome extension for tracking net worth from manual entries, approved sites, and public Ethereum addresses. [Install and try it](https://github.com/anant-x/vaultview#install-from-github).
 
+## Collaborations
+
+- [TPL Fan Prediction](https://github.com/mayank20222/tplfanprediction): a ball-by-ball cricket prediction prototype I built with [Mayank](https://github.com/mayank20222). Fans pick the outcome of the next delivery while a match operator manages the game.
+
 ## Other repositories
 
 - [Boundary Battle](https://github.com/anant-x/cricket-predictor): ball-by-ball cricket predictions and a live leaderboard.
