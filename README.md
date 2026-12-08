@@ -18,3 +18,13 @@ A tournament platform that takes players from registration and Razorpay checkout
 A prototype that turns a product URL into a vertical promo video. The generation route extracts page metadata, hands it off to a renderer, and returns a playable video.
 
 [Generation route](https://github.com/anant-x/URL-to-Video-Generator/blob/main/app/api/generate-video/route.ts)
+
+### [VaultView](https://github.com/anant-x/vaultview)
+A read-only Chrome extension for tracking net worth from manual entries, approved sites, and public Ethereum addresses. [Install and try it](https://github.com/anant-x/vaultview#install-from-github).
+
+## Other repositories
+
+- [Boundary Battle](https://github.com/anant-x/cricket-predictor): ball-by-ball cricket predictions and a live leaderboard.
+- [SolverPlug](https://github.com/anant-x/solverplug): Chrome extension for supported forms, with a local economics cost-table calculator.
+- [Shorts Bot](https://github.com/anant-x/shorts-bot): clips long videos into captioned Shorts, with optional upload.
+- [YouTube Shorts Automation](https://github.com/anant-x/youtube-shorts-automation): generates vertical videos and can publish them on a schedule.
