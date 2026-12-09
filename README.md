@@ -11,25 +11,31 @@ I’m Anant, a computing student at PolyU. I build web apps and Chrome extension
 ## Selected work
 
 ### 01 · [PrepSetu](https://github.com/anant-x/placement-prep-ai)
-Interview practice for Indian engineering students. The app picks questions from a curated bank, scores answers against a shared rubric, and saves session summaries so students know what to work on next.
 
-[Tests](https://github.com/anant-x/placement-prep-ai/tree/main/tests) · [Database migrations](https://github.com/anant-x/placement-prep-ai/tree/main/db)
+Interview practice for Indian engineering students. I use a curated question bank and a shared scoring rubric so a student can see what their answer covered, what it missed, and what to practise next.
 
-### 02 · [SolverPlug](https://github.com/anant-x/solverplug) and [VaultView](https://github.com/anant-x/vaultview)
-Two Chrome extensions. **SolverPlug** checks economics cost tables locally and leaves form submission to the user. **VaultView** combines manual assets, approved balance sources, and public Ethereum data in a read-only dashboard.
+[![PrepSetu’s sample feedback report: readiness score, strengths, weaknesses, and six scoring dimensions](./profile/prepsetu-sample-report.jpg)](https://placement-prep-ai-one.vercel.app/sample-report)
 
-[Install SolverPlug](https://github.com/anant-x/solverplug#install-from-github) · [Install VaultView](https://github.com/anant-x/vaultview#install-from-github)
+[Open the sample report](https://placement-prep-ai-one.vercel.app/sample-report) · [Source code](https://github.com/anant-x/placement-prep-ai) · [Tests](https://github.com/anant-x/placement-prep-ai/tree/main/tests)  
+*Screenshot from the public demo. Scores are illustrative, not student data.*
 
-### 03 · [Sports Arena Tournaments](https://github.com/anant-x/sports-arena-tournaments)
-Tournament software covering player registration, checkout, fixtures, scoring, and standings. Organizers can manage entries and export records.
+### 02 · [SolverPlug](https://github.com/anant-x/solverplug)
 
-### 04 · [VideoBlitz](https://github.com/anant-x/URL-to-Video-Generator)
-A prototype that turns a product URL into a vertical promo video. It extracts page metadata and passes it to a renderer.
+A Chrome extension with an economics cost-table calculator. The calculator runs without an API key, and form submission stays with the user.
 
-[Generation route](https://github.com/anant-x/URL-to-Video-Generator/blob/main/app/api/generate-video/route.ts)
+[Install SolverPlug](https://github.com/anant-x/solverplug#install-from-github)
 
-### 05 · Operator (private build)
-A Chrome extension for running browser tasks in parallel without taking focus from the tab you’re using.
+### 03 · [VaultView](https://github.com/anant-x/vaultview)
+
+A read-only net worth tracker for manual entries, approved balance sources, and public Ethereum addresses. Wallet lookups work with an address alone; the extension doesn’t connect a wallet or sign transactions.
+
+[Install VaultView](https://github.com/anant-x/vaultview#install-from-github)
+
+### Also building
+
+- **[Sports Arena Tournaments](https://github.com/anant-x/sports-arena-tournaments)** · A tournament platform with separate player and organizer flows, from player registration and checkout to organizer-managed fixtures, standings, and exports.
+- **[VideoBlitz](https://github.com/anant-x/URL-to-Video-Generator)** · A URL-to-video prototype. It separates extracting product-page metadata from rendering the video. [Generation route](https://github.com/anant-x/URL-to-Video-Generator/blob/main/app/api/generate-video/route.ts).
+- **Operator (private build)** · A Chrome extension that runs parallel browser tasks in separate tabs without taking focus away from the tab in use.
 
 ## Collaborations
 
