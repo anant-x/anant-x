@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="336" viewBox="0 0 440 336" role="img" aria-labelledby="t d">
+<title id="t">Languages / by code size</title><desc id="d">JavaScript 56.5%, TypeScript 25.5%, Rust 7.0%, HTML 4.9%, Python 2.3%, CSS 2.2%</desc>
+<style>
+  @keyframes rise { from { opacity: 0; transform: translateY(6px) } }
+  @keyframes grow { from { transform: scaleX(0) } }
+  .in { animation: rise .6s ease-out backwards }
+  .bar { transform-box: fill-box; transform-origin: left; animation: grow 1s ease-out backwards }
+  @media (prefers-reduced-motion: reduce) { .in, .bar { animation: none } }
+</style>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111e"/><stop offset="1" stop-color="#151228"/></linearGradient>
+  <linearGradient id="ln"><stop stop-color="#56f0c9"/><stop offset="1" stop-color="#b1a0ff"/></linearGradient>
+  <linearGradient id="up" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#56f0c9"/><stop offset="1" stop-color="#b1a0ff"/></linearGradient>
+</defs>
+<rect x=".75" y=".75" width="438.5" height="334.5" rx="16" fill="url(#bg)" stroke="#596781" stroke-width="1.5"/>
+<circle cx="26" cy="27" r="3.5" fill="#56f0c9"/>
+<text x="38" y="31.5" fill="#a6f3df" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">LANGUAGES / BY CODE SIZE</text>
+<path d="M22 46h396" stroke="#617694" stroke-opacity=".48"/><path d="M22 46h52" stroke="url(#ln)" stroke-width="2.5"/>
+<clipPath id="pill"><rect x="22" y="66" width="396" height="10" rx="5"/></clipPath><g clip-path="url(#pill)"><rect x="22.0" y="66" width="223.7" height="10" fill="#f1e05a"/><rect x="245.7" y="66" width="100.9" height="10" fill="#3178c6"/><rect x="346.6" y="66" width="27.6" height="10" fill="#dea584"/><rect x="374.3" y="66" width="19.2" height="10" fill="#e34c26"/><rect x="393.5" y="66" width="9.3" height="10" fill="#3572A5"/><rect x="402.8" y="66" width="8.6" height="10" fill="#663399"/></g>
+<g class="in" style="animation-delay:0.0s">
+  <circle cx="28" cy="104" r="5" fill="#f1e05a"/>
+  <text x="42" y="108" fill="#e1e8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">JavaScript</text>
+  <rect x="200" y="99" width="170" height="6" rx="3" fill="#1b2740"/>
+  <rect class="bar" style="animation-delay:0.2s" x="200" y="99" width="170.0" height="6" rx="3" fill="#f1e05a"/>
+  <text x="418" y="108" text-anchor="end" fill="#a0b3c9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">56.5%</text>
+</g>
+<g class="in" style="animation-delay:0.1s">
+  <circle cx="28" cy="138" r="5" fill="#3178c6"/>
+  <text x="42" y="142" fill="#e1e8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">TypeScript</text>
+  <rect x="200" y="133" width="170" height="6" rx="3" fill="#1b2740"/>
+  <rect class="bar" style="animation-delay:0.3s" x="200" y="133" width="76.7" height="6" rx="3" fill="#3178c6"/>
+  <text x="418" y="142" text-anchor="end" fill="#a0b3c9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">25.5%</text>
+</g>
+<g class="in" style="animation-delay:0.2s">
+  <circle cx="28" cy="172" r="5" fill="#dea584"/>
+  <text x="42" y="176" fill="#e1e8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">Rust</text>
+  <rect x="200" y="167" width="170" height="6" rx="3" fill="#1b2740"/>
+  <rect class="bar" style="animation-delay:0.4s" x="200" y="167" width="21.0" height="6" rx="3" fill="#dea584"/>
+  <text x="418" y="176" text-anchor="end" fill="#a0b3c9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">7.0%</text>
+</g>
+<g class="in" style="animation-delay:0.3s">
+  <circle cx="28" cy="206" r="5" fill="#e34c26"/>
+  <text x="42" y="210" fill="#e1e8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">HTML</text>
+  <rect x="200" y="201" width="170" height="6" rx="3" fill="#1b2740"/>
+  <rect class="bar" style="animation-delay:0.5s" x="200" y="201" width="14.6" height="6" rx="3" fill="#e34c26"/>
+  <text x="418" y="210" text-anchor="end" fill="#a0b3c9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">4.9%</text>
+</g>
+<g class="in" style="animation-delay:0.4s">
+  <circle cx="28" cy="240" r="5" fill="#3572A5"/>
+  <text x="42" y="244" fill="#e1e8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">Python</text>
+  <rect x="200" y="235" width="170" height="6" rx="3" fill="#1b2740"/>
+  <rect class="bar" style="animation-delay:0.6s" x="200" y="235" width="7.1" height="6" rx="3" fill="#3572A5"/>
+  <text x="418" y="244" text-anchor="end" fill="#a0b3c9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">2.3%</text>
+</g>
+<g class="in" style="animation-delay:0.5s">
+  <circle cx="28" cy="274" r="5" fill="#663399"/>
+  <text x="42" y="278" fill="#e1e8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">CSS</text>
+  <rect x="200" y="269" width="170" height="6" rx="3" fill="#1b2740"/>
+  <rect class="bar" style="animation-delay:0.7s" x="200" y="269" width="6.5" height="6" rx="3" fill="#663399"/>
+  <text x="418" y="278" text-anchor="end" fill="#a0b3c9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">2.2%</text>
+</g>
+</svg>
