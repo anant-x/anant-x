@@ -14,6 +14,8 @@ const QUERY = `query($login: String!) {
     createdAt
     followers { totalCount }
     pullRequests { totalCount }
+    issues { totalCount }
+    repositoriesContributedTo(contributionTypes: [COMMIT, PULL_REQUEST, ISSUE], includeUserRepositories: false) { totalCount }
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
       nodes {
@@ -98,33 +100,50 @@ function statsCard(u) {
   const cc = u.contributionsCollection;
   const days = cc.contributionCalendar.weeks.flatMap((w) => w.contributionDays);
   const { current, longest } = streaks(days);
-  const items = [
+  const activeDays = days.filter((d) => d.contributionCount > 0).length;
+  const bestDay = Math.max(0, ...days.map((d) => d.contributionCount));
+  const years = Math.max(1, new Date().getFullYear() - new Date(u.createdAt).getFullYear());
+  // Candidates in priority order; anything at zero is skipped so the card never shows empty stats.
+  // The last few are always positive, so there are always 8 cells to fill.
+  const candidates = [
     ["Contributions · last year", cc.contributionCalendar.totalContributions],
     ["Commits · last year", cc.totalCommitContributions + cc.restrictedContributionsCount],
-    ["Current streak", `${current}d`],
-    ["Longest streak", `${longest}d`],
+    ["Current streak", current, "d"],
+    ["Longest streak", longest, "d"],
     ["Public repos", u.repositories.totalCount],
-    ["Pull requests", u.pullRequests.totalCount],
     ["Stars earned", stars],
     ["Followers", u.followers.totalCount],
+    ["Pull requests", u.pullRequests.totalCount],
+    ["Repos contributed to", u.repositoriesContributedTo?.totalCount ?? 0],
+    ["Issues opened", u.issues?.totalCount ?? 0],
+    ["Active days · last year", activeDays],
+    ["Best day · contributions", bestDay],
+    ["Years on GitHub", years, "+"],
   ];
+  const items = candidates
+    .filter(([, v]) => v > 0)
+    .slice(0, 8)
+    .map(([k, v, unit = ""]) => [k, fmt(v) + unit]);
   const W = 440, colW = 198;
   const cells = items.map(([k, v], i) => {
     const x = 22 + (i % 2) * colW, y = 64 + Math.floor(i / 2) * 50;
-    const val = typeof v === "number" ? fmt(v) : v;
+    const val = v;
     return `<g class="in" style="animation-delay:${0.08 * i}s">
   <text x="${x}" y="${y + 24}" fill="#f3f8ff" font-family="${FONT}" font-weight="750" font-size="24" letter-spacing="-.5">${esc(val)}</text>
   <text x="${x}" y="${y + 41}" fill="#a0b3c9" font-family="${MONO}" font-size="11" letter-spacing=".6">${esc(k)}</text>
 </g>`;
   });
-  // Mini contribution sparkline for the last 26 weeks.
-  const weekly = cc.contributionCalendar.weeks.slice(-26).map((w) => w.contributionDays.reduce((a, d) => a + d.contributionCount, 0));
-  const max = Math.max(1, ...weekly), sx = 22, sy = 306, sw = W - 44, sh = 28;
-  const pts = weekly.map((v, i) => `${(sx + (i * sw) / Math.max(1, weekly.length - 1)).toFixed(1)},${(sy - (v / max) * sh).toFixed(1)}`);
-  const spark = weekly.length > 1
-    ? `<path d="M${sx},${sy} L${pts.join(" L")} L${sx + sw},${sy} Z" fill="#56f0c9" fill-opacity=".1"/><polyline points="${pts.join(" ")}" fill="none" stroke="url(#ln)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="${W - 22}" y="${sy + 16}" text-anchor="end" fill="#7d8ca3" font-family="${MONO}" font-size="10" letter-spacing="1">LAST 26 WEEKS</text>`
-    : "";
+  // Weekly contribution bars for the last 52 weeks; empty weeks stay visible as dim ticks.
+  const weekly = cc.contributionCalendar.weeks.slice(-52).map((w) => w.contributionDays.reduce((a, d) => a + d.contributionCount, 0));
+  const max = Math.max(1, ...weekly), bx = 22, base = 306, bh = 34, step = (W - 44) / Math.max(1, weekly.length), bw = Math.max(2, step - 2.2);
+  const bars = weekly.map((v, i) => {
+    const h = v > 0 ? Math.max(4, Math.sqrt(v / max) * bh) : 2;
+    const fill = v > 0 ? "url(#bar)" : "#24324b";
+    return `<rect class="in" style="animation-delay:${(0.4 + i * 0.012).toFixed(3)}s" x="${(bx + i * step).toFixed(1)}" y="${(base - h).toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="1.2" fill="${fill}"/>`;
+  });
+  const spark = `<defs><linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#56f0c9"/><stop offset="1" stop-color="#b1a0ff"/></linearGradient></defs>
+${bars.join("")}
+<text x="${W - 22}" y="${base + 18}" text-anchor="end" fill="#7d8ca3" font-family="${MONO}" font-size="10" letter-spacing="1">WEEKLY · LAST 12 MONTHS</text>`;
   return frame(W, 336, "Activity / GitHub stats", cells.join("\n") + "\n" + spark);
 }
 
