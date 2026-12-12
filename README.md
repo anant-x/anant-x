@@ -6,7 +6,6 @@ I’m Anant, a computing student at PolyU. I build web apps and Chrome extension
   <a href="https://fastlane-steel.vercel.app"><img alt="Website" src="https://img.shields.io/badge/website-fastlane-56f0c9?style=for-the-badge&labelColor=08111e&logo=vercel&logoColor=56f0c9"></a>
   <a href="https://github.com/anant-x?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-browse_all-b1a0ff?style=for-the-badge&labelColor=08111e&logo=github&logoColor=b1a0ff"></a>
   <a href="https://github.com/anant-x?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/anant-x?style=for-the-badge&label=followers&color=8ab9ed&labelColor=08111e&logo=github&logoColor=8ab9ed"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=anant-x&style=for-the-badge&color=56f0c9&label=profile+views">
 </p>
 
 [Selected work](#selected-work) · [GitHub activity](#github-activity) · [Collaborations](#collaborations) · [All repositories](https://github.com/anant-x?tab=repositories)
@@ -49,7 +48,7 @@ A read-only net worth tracker for manual entries, approved balance sources, and 
 ## GitHub activity
 
 <p>
-  <img src="https://raw.githubusercontent.com/anant-x/anant-x/output/stats.svg" alt="GitHub stats: contributions, commits, streaks, repos, pull requests, stars, and followers" width="49%">
+  <img src="https://raw.githubusercontent.com/anant-x/anant-x/output/stats.svg" alt="GitHub activity: contributions, streaks and weekly commit history" width="49%">
   <img src="https://raw.githubusercontent.com/anant-x/anant-x/output/languages.svg" alt="Top languages by code size across public repositories" width="49%">
 </p>
 
