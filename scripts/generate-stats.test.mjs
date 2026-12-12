@@ -89,3 +89,10 @@ test("languages can be excluded and long names are truncated", () => {
 test("text is escaped in the SVG", () => {
   assert.equal(esc(`<a href="x">'&`), "&lt;a href=&quot;x&quot;&gt;&#39;&amp;");
 });
+
+test("future days in the current-year calendar do not reset the current streak", () => {
+  const past = [day("2026-12-10", 2), day("2026-12-11", 1), day("2026-12-12", 3)];
+  const thisYear = cal([...past, day("2026-12-13", 0), day("2026-12-14", 0), day("2026-12-31", 0)]);
+  const stats = pickStats(profile({ days: past, calendars: [thisYear] }), new Date("2026-12-12"));
+  assert.ok(stats.some(([k, v]) => k === "Current streak" && v === "3d"), JSON.stringify(stats));
+});

@@ -138,8 +138,11 @@ export function aggregateLanguages(repos, exclude = []) {
 
 export function pickStats({ user, calendars }, now = new Date()) {
   const cc = user.contributionsCollection;
-  const allDays = mergeDays(calendars?.length ? calendars : [cc.contributionCalendar]);
   const yearDays = cc.contributionCalendar.weeks.flatMap((w) => w.contributionDays);
+  // Per-year calendars run to 31 December; days after the rolling calendar's last
+  // day ("today" in the owner's timezone) are in the future and must not reset streaks.
+  const lastDay = yearDays.at(-1)?.date;
+  const allDays = mergeDays(calendars?.length ? calendars : [cc.contributionCalendar]).filter((d) => !lastDay || d.date <= lastDay);
   const { current, longest } = streaks(allDays);
   const stars = user.repositories.nodes.reduce((a, r) => a + r.stargazerCount, 0);
   const years = Math.floor((now - new Date(user.createdAt)) / (365.25 * 86400000));
