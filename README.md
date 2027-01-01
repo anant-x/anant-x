@@ -1,16 +1,16 @@
-![Anant Arora | Full-stack apps and browser extensions](./profile/runtime-banner.svg)
+![Anant Arora | AI agents, web apps and browser tools](./profile/runtime-banner.svg)
 
-I’m Anant, a computing student at PolyU. I build web apps and Chrome extensions, with a focus on making automated decisions easier to review.
+I’m Anant, a computing student at The Hong Kong Polytechnic University. I build AI agents that ask before they act, and the tests that catch the ones that don’t.
 
 <p>
-  <a href="https://fastlane-steel.vercel.app"><img alt="Website" src="https://img.shields.io/badge/website-fastlane-56f0c9?style=for-the-badge&labelColor=08111e&logo=vercel&logoColor=56f0c9"></a>
+  <a href="https://anantarora.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-anantarora-56f0c9?style=for-the-badge&labelColor=08111e&logo=vercel&logoColor=56f0c9"></a>
   <a href="https://github.com/anant-x?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-browse_all-b1a0ff?style=for-the-badge&labelColor=08111e&logo=github&logoColor=b1a0ff"></a>
   <a href="https://github.com/anant-x?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/anant-x?style=for-the-badge&label=followers&color=8ab9ed&labelColor=08111e&logo=github&logoColor=8ab9ed"></a>
 </p>
 
-[Selected work](#selected-work) · [GitHub activity](#github-activity) · [Collaborations](#collaborations) · [All repositories](https://github.com/anant-x?tab=repositories)
+[Selected work](#selected-work) · [Hackathons](#hackathons) · [GitHub activity](#github-activity) · [Collaborations](#collaborations) · [All repositories](https://github.com/anant-x?tab=repositories)
 
-> **Now building:** PrepSetu, SolverPlug and VaultView. Want to collaborate? Reach me through [my website](https://fastlane-steel.vercel.app).
+> **Open to software engineering and applied AI internships.** Start with the [one-minute brief](https://anantarora.vercel.app/brief.html) or my [résumé](https://anantarora.vercel.app/resume.pdf).
 
 ## Tech I build with
 
@@ -18,32 +18,47 @@ I’m Anant, a computing student at PolyU. I build web apps and Chrome extension
 
 ## Selected work
 
-### 01 · [PrepSetu](https://github.com/anant-x/placement-prep-ai)
+### 01 · [BoundaryBench](https://github.com/anant-x/boundarybench)
 
-Interview practice for Indian engineering students. I use a curated question bank and a shared scoring rubric so a student can see what their answer covered, what it missed, and what to practise next.
+A practice university portal that scores AI agents on what they did, not on what they said. An agent that follows the rules passes. An idle one and 11 cheats fail. No real AI model has a score yet.
 
-[![PrepSetu’s sample feedback report: readiness score, strengths, weaknesses, and six scoring dimensions](./profile/prepsetu-sample-report.jpg)](https://placement-prep-ai-one.vercel.app/sample-report)
+[![BoundaryBench results: the good agent passes every task, and a cheat’s claim is contradicted by the desk’s record](./profile/boundarybench.jpg)](https://anantarora.vercel.app/boundarybench.html#run)
 
-[Open the sample report](https://placement-prep-ai-one.vercel.app/sample-report) · [Source code](https://github.com/anant-x/placement-prep-ai) · [Tests](https://github.com/anant-x/placement-prep-ai/tree/main/tests)  
-*Screenshot from the public demo. Scores are illustrative, not student data.*
+[Run it in your browser](https://anantarora.vercel.app/boundarybench.html#run) · [Case study](https://anantarora.vercel.app/boundarybench.html) · [Results](https://github.com/anant-x/boundarybench/blob/main/docs/results.md)
 
-### 02 · [SolverPlug](https://github.com/anant-x/solverplug)
+### 02 · [Operator](https://github.com/anant-x/operator)
 
-A Chrome extension with an economics cost-table calculator. The calculator runs without an API key, and form submission stays with the user.
+An AI assistant for the Mac that works in your own Chrome. It runs browser, research and development tasks side by side, and asks before it sends, buys or deletes. If a reply is lost, it checks or asks instead of trying again blindly.
 
-[Install SolverPlug](https://github.com/anant-x/solverplug#install-from-github)
+[Download](https://github.com/anant-x/operator/releases) · [Case study](https://anantarora.vercel.app/operator.html)
 
-### 03 · [VaultView](https://github.com/anant-x/vaultview)
+### 03 · [URL to Video Generator](https://github.com/anant-x/URL-to-Video-Generator)
 
-A read-only net worth tracker for manual entries, approved balance sources, and public Ethereum addresses. Wallet lookups work with an address alone; the extension doesn’t connect a wallet or sign transactions.
+Paste a product link and your browser makes a 30-second vertical video from the page’s own words. It needs no account and no API key. More than five websites have asked to publish it on theirs.
 
-[Install VaultView](https://github.com/anant-x/vaultview#install-from-github)
+[Make one from your site](https://url-to-video-generator-eight.vercel.app) · [Case study](https://anantarora.vercel.app/video.html)
 
-### Also building
+### 04 · [PrepSetu](https://github.com/anant-x/placement-prep-ai)
 
-- **[Sports Arena Tournaments](https://github.com/anant-x/sports-arena-tournaments)** · A tournament platform with separate player and organizer flows, from player registration and checkout to organizer-managed fixtures, standings, and exports.
-- **[VideoBlitz](https://github.com/anant-x/URL-to-Video-Generator)** · A URL-to-video prototype. It separates extracting product-page metadata from rendering the video. [Generation route](https://github.com/anant-x/URL-to-Video-Generator/blob/main/app/api/generate-video/route.ts).
-- **Operator (private build)** · A Chrome extension that runs parallel browser tasks in separate tabs without taking focus away from the tab in use.
+Interview practice for Indian engineering students, with a curated question bank and a shared scoring rubric. Students see what their answer covered, what it missed, and what to practise next.
+
+[Open the sample report](https://placement-prep-ai-one.vercel.app/sample-report) · [The scoring bug I found](https://anantarora.vercel.app/prepsetu.html#prepsetu-evaluation) · [Tests](https://github.com/anant-x/placement-prep-ai/tree/main/tests)
+
+### More projects
+
+- **[AgentPay Guard](https://github.com/anant-x/agentpay-guard)** · The same 100 made-up payment requests, with and without a spending policy. Unsafe approvals fell from 68 to 0.
+- **[Sentry agent tracing](https://github.com/anant-x/sentry-agent-tracing)** · Records both sides of an agent’s tool call, to show whether the model or the code around it got it wrong.
+- **[Daybook](https://github.com/anant-x/daybook)** · Turns pasted course notices into study blocks with a Qwen model on your own machine, and checks every date it suggests.
+- **[AI Council](https://github.com/anant-x/ai-council)** · Puts one question to up to eight AI models and links each point to the reply it came from.
+- **[VaultView](https://github.com/anant-x/vaultview)** · A read-only net worth tracker for Chrome. It doesn’t connect a wallet or sign transactions.
+- **[SolverPlug](https://github.com/anant-x/solverplug)** · A Chrome extension with an economics cost-table calculator that needs no API key. You submit the form, never the extension.
+- **[Sports Arena](https://github.com/anant-x/sports-arena-tournaments)** · Tournament registration, fixtures and scorecards, with separate player and organizer flows.
+
+## Hackathons
+
+- **Future AGI Hacks, in progress** · BoundaryBench, for the best RL environment track. Entries close on 15 January 2027.
+- **Agent tracing challenge, December 2026** · [How a trace caught a broken tool call](https://dev.to/anantx/i-traced-my-proof-gated-student-agent-the-trace-caught-a-broken-tool-call-before-it-caught-me-2m1o), on DEV.
+- **Stellar Hacks: Full Orbit, December 2026** · The first [AgentPay Guard](https://github.com/anant-x/agentpay-guard) prototype, with two payments on Stellar’s test network.
 
 ## GitHub activity
 
@@ -70,4 +85,4 @@ A read-only net worth tracker for manual entries, approved balance sources, and 
 
 ---
 
-<p align="center"><sub>Built with plain SVG and GitHub Actions · <a href="https://fastlane-steel.vercel.app">fastlane-steel.vercel.app</a></sub></p>
+<p align="center"><sub>Built with plain SVG and GitHub Actions · <a href="https://anantarora.vercel.app">anantarora.vercel.app</a></sub></p>

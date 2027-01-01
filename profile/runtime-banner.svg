@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-labelledby="title desc">
-<title id="title">Anant Arora</title><desc id="desc">Developer profile for web apps and browser tools, with an animated geometric browser diagram.</desc>
+<title id="title">Anant Arora</title><desc id="desc">Developer profile for AI agents, web apps and browser tools, with an animated geometric browser diagram.</desc>
 <style>
   @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1) } 50% { opacity: .35; transform: scale(1.5) } }
   @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
@@ -40,17 +40,17 @@
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
     <circle class="live" cx="42" cy="27" r="4" fill="#56f0c9"/>
     <text x="56" y="32" fill="#a6f3df" font-size="14" letter-spacing="2">ANANT-X / DEVELOPER PROFILE</text>
-    <text x="35" y="230" fill="#a0b3c9" font-size="13" letter-spacing="1.5">WEB APPS  /  BROWSER TOOLS  /  AUTOMATION</text>
+    <text x="35" y="230" fill="#a0b3c9" font-size="13" letter-spacing="1.5">AI AGENTS  /  WEB APPS  /  BROWSER TOOLS</text>
     <text x="575" y="31" fill="#a9b7cc" font-size="12" letter-spacing="2">FIG 01  /  BROWSER RUNTIME</text>
   </g>
   <text x="34" y="130" fill="#f3f8ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="750" font-size="72" letter-spacing="-3">Anant Arora</text>
   <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17">
     <text x="38" y="172" fill="#56f0c9">&gt;</text>
     <g fill="#bac8e0">
-      <text class="role r1" x="60" y="172">Full-stack apps &amp; browser extensions<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
-      <text class="role r2" x="60" y="172">Chrome extensions that stay out of the way<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
-      <text class="role r3" x="60" y="172">Interview prep for engineering students<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
-      <text class="role r4" x="60" y="172">Automated decisions you can actually review<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
+      <text class="role r1" x="60" y="172">AI agents that ask before they act<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
+      <text class="role r2" x="60" y="172">Tests that catch the ones that don’t<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
+      <text class="role r3" x="60" y="172">Product links turned into short videos<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
+      <text class="role r4" x="60" y="172">Automated decisions you can review<tspan class="cursor" fill="#56f0c9">▍</tspan></text>
     </g>
   </g>
   <g class="float" fill="none" stroke-width="1.6">
