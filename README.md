@@ -39,11 +39,23 @@ A read-only net worth tracker for manual entries, approved balance sources, and 
 
 [Install VaultView](https://github.com/anant-x/vaultview#install-from-github)
 
+### 04 · [Operator](https://github.com/anant-x/operator)
+
+A desktop app and Chrome extension that runs browser tasks in background tabs. Tasks started in the app ask before actions like submitting a form, then check what the page shows afterwards.
+
+[Source code](https://github.com/anant-x/operator) · [Security notes](https://github.com/anant-x/operator/blob/main/docs/SECURITY.md)
+
+### 05 · [BoundaryBench](https://github.com/anant-x/boundarybench)
+
+Tests for approval gates on AI agents. It approves one exact action, changes one thing at a time and checks the gate says no.
+
 ### Also building
 
+- **[AgentPay Guard](https://github.com/anant-x/agentpay-guard)** · Spending limits for an agent that pays in Stellar testnet XLM. Larger payments wait for a typed approval.
+- **[Sentry agent tracing](https://github.com/anant-x/sentry-agent-tracing)** · Traces a small local model and its tool calls, to see whether the model or the code made the mistake.
+- **[Daybook](https://github.com/anant-x/daybook)** · A terminal view of overdue work and upcoming deadlines, kept in one local JSON file.
 - **[Sports Arena Tournaments](https://github.com/anant-x/sports-arena-tournaments)** · A tournament platform with separate player and organizer flows, from player registration and checkout to organizer-managed fixtures, standings, and exports.
 - **[VideoBlitz](https://github.com/anant-x/URL-to-Video-Generator)** · A URL-to-video prototype. It separates extracting product-page metadata from rendering the video. [Generation route](https://github.com/anant-x/URL-to-Video-Generator/blob/main/app/api/generate-video/route.ts).
-- **Operator (private build)** · A Chrome extension that runs parallel browser tasks in separate tabs without taking focus away from the tab in use.
 
 ## GitHub activity
 
