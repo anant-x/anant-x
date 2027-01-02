@@ -28,7 +28,7 @@ A practice university portal that scores AI agents on what they did, not on what
 
 ### 02 · [Operator](https://github.com/anant-x/operator)
 
-An AI assistant for the Mac that works in your own Chrome. It runs browser, research and development tasks side by side, and asks before it sends, buys or deletes. If a reply is lost, it checks or asks instead of trying again blindly.
+An AI assistant for the Mac that works in your own Chrome. It runs browser, research and development tasks side by side, and is built to ask before it sends, buys or deletes. Version 18.1 still misses some buttons, and the fix is being tested. If a reply is lost, it checks or asks instead of trying again blindly.
 
 [Download](https://github.com/anant-x/operator/releases) · [Case study](https://anantarora.vercel.app/operator.html)
 
